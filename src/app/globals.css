@@ -42,8 +42,49 @@ a {
   text-decoration: none;
 }
 
+.repro-page {
+  width: min(680px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 96px 0;
+}
+
+.repro-page h1 {
+  margin: 12px 0 20px;
+  font-size: clamp(36px, 7vw, 64px);
+  line-height: 1;
+}
+
+.repro-page p {
+  max-width: 62ch;
+  color: #6b7280;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.repro-eyebrow {
+  font-family: var(--font-geist-mono);
+  font-size: 13px !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.repro-link {
+  display: inline-flex;
+  margin-top: 32px;
+  padding: 14px 20px;
+  border-radius: 10px;
+  color: white;
+  background: #171717;
+  font-weight: 600;
+}
+
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
+  }
+
+  .repro-link {
+    color: #171717;
+    background: #ededed;
   }
 }

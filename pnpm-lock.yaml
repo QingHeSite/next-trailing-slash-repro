@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       next:
-        specifier: 16.3.1
-        version: 16.3.1(@babel/core@7.29.7)(@types/node@20.19.43)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: 16.3.1-canary.25
+        version: 16.3.1-canary.25(@babel/core@7.29.7)(@types/node@20.19.43)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react:
         specifier: 19.2.8
         version: 19.2.8
@@ -367,60 +367,60 @@ packages:
       '@emnapi/core': ^1.7.1 || ^2.0.0-alpha.4
       '@emnapi/runtime': ^1.7.1 || ^2.0.0-alpha.4
 
-  '@next/env@16.3.1':
-    resolution: {integrity: sha512-35G3xwkQUb2oETSDjFXGrVugknoayLFBh7vSE+yAcl9IP2zT9wyGwq7297AYHR11kJld807t5f8AJBs6WBzXsQ==}
+  '@next/env@16.3.1-canary.25':
+    resolution: {integrity: sha512-x1Nhf73/7HIQdy43DOR+gLl+5+ZmBzTovSrhhAJSWwFq4fhxGSURIb5D3nuekTCHUe2xlnRkue4g+gl6Sop1sw==}
 
   '@next/eslint-plugin-next@16.3.1':
     resolution: {integrity: sha512-B4SznlXwVpaLDa7Tbi6zLuueria2d/PmFDhXyDymPGrk2r1n/RMJmcn5FZq1L64k+Jsyte1lKvOr7lP9Xo80mQ==}
 
-  '@next/swc-darwin-arm64@16.3.1':
-    resolution: {integrity: sha512-ABMIu2zQ7cnNIHm5ivKGwZwUrm0pAai3yiJ/gK/rF1c1VP9UOnj7XECbMKFdVKp9I9eMYq9NoDs1WXOoowxzJw==}
+  '@next/swc-darwin-arm64@16.3.1-canary.25':
+    resolution: {integrity: sha512-tWeS00UuVP4zwn7yQlv0+w/z+w1XfLn6EDduvFWvZDkIg27xfST2BkbFWmYr0QGEsF2k+WcV2AJfezQDsRmSCw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@16.3.1':
-    resolution: {integrity: sha512-gNG21e/UnrroeScbY/QndUEdl0mF1FRibW7BBeYUz/5ABCepjqDdEdgr592vpzMtCn/m7FTjYq3TN4TpyDnutw==}
+  '@next/swc-darwin-x64@16.3.1-canary.25':
+    resolution: {integrity: sha512-Ey5tn/XqLFtK1zJ4WwIenAthuM/xGcNYCIDmbYovKSWAVlA+lqkfeaLX/2f+Q/2L0Xi0Gh8dhzN83aDPj1dGSw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@16.3.1':
-    resolution: {integrity: sha512-6B6Lw016iwNUQuaJoraMMTLh6TwHzFUtxipSScD1F3YyymcrRWkobodRS2ftIOkF5vrs4zNlyUrTC5YZQ9Lz5w==}
+  '@next/swc-linux-arm64-gnu@16.3.1-canary.25':
+    resolution: {integrity: sha512-GSHjXa2HmKD4Lsh4kEUT+1uq9f3cdVeAHpckn1FMs1eVbpX4o5+zpio5cQ9p24oUDHmQ021HGd69OtUgadBphg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-arm64-musl@16.3.1':
-    resolution: {integrity: sha512-JUiPXZKK9wOhjf4MgDiH29GZLxfqOesbLtHq2pDxwH/WwscTRV2ToymnOTh1egzaZf0ueUf8T2+CeYTGHjW0Iw==}
+  '@next/swc-linux-arm64-musl@16.3.1-canary.25':
+    resolution: {integrity: sha512-ZEecH+KLppaa6jjjYG5zzA67CqMfX9nnLjOXcqL8J5HsEBhXZ3BmXbb9wIT0vKUst/IEKyl5hYSrQfsYESEgag==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-linux-x64-gnu@16.3.1':
-    resolution: {integrity: sha512-Uog9jsrmIRIL/lfvIp9htmskSNC7JcQsMVucXL2V2YY1y/D9IUN3LPEafqy0zRJ2cIU1SQ0V6F6TlffQ+pLAGg==}
+  '@next/swc-linux-x64-gnu@16.3.1-canary.25':
+    resolution: {integrity: sha512-DQJRpMp/rb93Y6ns4yT3+RWG/7zE69kCXWFmaGSGIm8DYCJ80xhOmouCxmt5kDAu7S8Z6X1LAOziEP13FQc25w==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-x64-musl@16.3.1':
-    resolution: {integrity: sha512-6yy3FT13KgUFOj5H8bl8w/6nKiJwHIvbtwh1V+1acsu+7y4tJjnemSa6mhsh53BeoVrlozE+fMgZhXH46WmjMA==}
+  '@next/swc-linux-x64-musl@16.3.1-canary.25':
+    resolution: {integrity: sha512-An/lP7X8HWQO3t0hS3mi+7B5uLe0CVqPeK9zlSzkaw0CwSivp0wSD04+vjPM7tReahYZOh+iWBj0e2f0vxSbNQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-win32-arm64-msvc@16.3.1':
-    resolution: {integrity: sha512-iOoN1QecUoGNZik536U/vtK43YwgyrCsGIkth52yIkl612n+0C9MjSnJbQAikISpb+WYRooBVhaDlUW7iZoKog==}
+  '@next/swc-win32-arm64-msvc@16.3.1-canary.25':
+    resolution: {integrity: sha512-SoechUd90jybDiz0Z1PclmJqY78m1aVyP08d8JkBaH2onnpZe12xyzMqmrEwu683FCwOygfKAukzV5csAtvwxQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@16.3.1':
-    resolution: {integrity: sha512-d/k+PpAriUPaeMJJOG7HUSdqfEX46FEPWU1p3/nm2ACmXhj9hFEWdFODUBIpkuijXYkfL90qZzTqVPRp4BW/hw==}
+  '@next/swc-win32-x64-msvc@16.3.1-canary.25':
+    resolution: {integrity: sha512-coGd3eXBykI3ORU7SkZjZhNyqFuJ/cBZFfgNJQg494BsAbl9iaBWSexQrRlBpsrpAXnLtmQ7ragke+/oisCAfQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -1398,8 +1398,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  next@16.3.1:
-    resolution: {integrity: sha512-hsAp0i7Rh+/dhe7DGIeN2YlpLM1DP4MNxti9EtDMtqcO612X81MvvEj388/oTce9U1EcEIOWDlGq0zRwrBKvuA==}
+  next@16.3.1-canary.25:
+    resolution: {integrity: sha512-nOgah6mECi+sLBL4dHwmxBOhcAp0QZHMT8/AHy7I0+cVsmOdE/OSbLY/KSR1M+gPKgj/sS0JS2JFJuuNwxkXTA==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -2129,7 +2129,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.3
     optional: true
 
-  '@next/env@16.3.1': {}
+  '@next/env@16.3.1-canary.25': {}
 
   '@next/eslint-plugin-next@16.3.1(eslint@9.39.5)':
     dependencies:
@@ -2138,28 +2138,28 @@ snapshots:
     transitivePeerDependencies:
       - eslint
 
-  '@next/swc-darwin-arm64@16.3.1':
+  '@next/swc-darwin-arm64@16.3.1-canary.25':
     optional: true
 
-  '@next/swc-darwin-x64@16.3.1':
+  '@next/swc-darwin-x64@16.3.1-canary.25':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@16.3.1':
+  '@next/swc-linux-arm64-gnu@16.3.1-canary.25':
     optional: true
 
-  '@next/swc-linux-arm64-musl@16.3.1':
+  '@next/swc-linux-arm64-musl@16.3.1-canary.25':
     optional: true
 
-  '@next/swc-linux-x64-gnu@16.3.1':
+  '@next/swc-linux-x64-gnu@16.3.1-canary.25':
     optional: true
 
-  '@next/swc-linux-x64-musl@16.3.1':
+  '@next/swc-linux-x64-musl@16.3.1-canary.25':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@16.3.1':
+  '@next/swc-win32-arm64-msvc@16.3.1-canary.25':
     optional: true
 
-  '@next/swc-win32-x64-msvc@16.3.1':
+  '@next/swc-win32-x64-msvc@16.3.1-canary.25':
     optional: true
 
   '@nodelib/fs.scandir@2.1.5':
@@ -3286,9 +3286,9 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next@16.3.1(@babel/core@7.29.7)(@types/node@20.19.43)(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
+  next@16.3.1-canary.25(@babel/core@7.29.7)(@types/node@20.19.43)(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
     dependencies:
-      '@next/env': 16.3.1
+      '@next/env': 16.3.1-canary.25
       '@swc/helpers': 0.5.23
       baseline-browser-mapping: 2.11.15
       caniuse-lite: 1.0.30001809
@@ -3297,14 +3297,14 @@ snapshots:
       react-dom: 19.2.8(react@19.2.8)
       styled-jsx: 5.1.6(@babel/core@7.29.7)(react@19.2.8)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 16.3.1
-      '@next/swc-darwin-x64': 16.3.1
-      '@next/swc-linux-arm64-gnu': 16.3.1
-      '@next/swc-linux-arm64-musl': 16.3.1
-      '@next/swc-linux-x64-gnu': 16.3.1
-      '@next/swc-linux-x64-musl': 16.3.1
-      '@next/swc-win32-arm64-msvc': 16.3.1
-      '@next/swc-win32-x64-msvc': 16.3.1
+      '@next/swc-darwin-arm64': 16.3.1-canary.25
+      '@next/swc-darwin-x64': 16.3.1-canary.25
+      '@next/swc-linux-arm64-gnu': 16.3.1-canary.25
+      '@next/swc-linux-arm64-musl': 16.3.1-canary.25
+      '@next/swc-linux-x64-gnu': 16.3.1-canary.25
+      '@next/swc-linux-x64-musl': 16.3.1-canary.25
+      '@next/swc-win32-arm64-msvc': 16.3.1-canary.25
+      '@next/swc-win32-x64-msvc': 16.3.1-canary.25
       sharp: 0.35.3(@types/node@20.19.43)
     transitivePeerDependencies:
       - '@babel/core'

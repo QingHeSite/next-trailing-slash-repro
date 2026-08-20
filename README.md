@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js static-export trailing-slash reproduction
 
-## Getting Started
+This project reproduces a version-skew navigation with:
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```ts
+output: "export"
+trailingSlash: true
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The generated mixed deployment serves the home HTML from build A and the
+`/target/` HTML/RSC payload from build B while retaining assets from both
+builds.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Run
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+pnpm repro:build
+pnpm repro:serve
+```
 
-## Learn More
+Open <http://localhost:8765/>, open the browser Network panel with Preserve log
+enabled, and click `Open /target/`.
 
-To learn more about Next.js, take a look at the following resources:
+The link explicitly targets `/target/`. If the installed Next.js version is
+affected, the build-ID mismatch performs a hard navigation to `/target`
+without the configured trailing slash. The local server intentionally serves
+directory indexes without redirecting so the pathname chosen by Next.js stays
+visible.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The build command writes ignored artifacts to:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+.repro/out-a
+.repro/out-b
+.repro/out-mixed
+```
